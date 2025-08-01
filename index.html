@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Divas Lanches</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #fff8f0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding-top: 70px;
+    }
+    .navbar {
+      background-color: #dc3545;
+    }
+    .card-img-top {
+      height: 180px;
+      object-fit: cover;
+    }
+    .carousel-inner img {
+      height: 700px;
+      width: 2000px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar fixed-top navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#">Divas Lanches</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+      aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link active text-white">Início</a></li>
+        <li class="nav-item"><a href="cardapio.html" class="nav-link text-white">Cardápio</a></li>
+        <li class="nav-item"><a href="pedido.html" class="nav-link text-white">Pedido</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+  <!-- Carousel -->
+  <div id="carouselNovidades" class="carousel slide mb-5" data-bs-ride="carousel">
+    <div class="carousel-inner rounded shadow-sm">
+      <div class="carousel-item active">
+        <img src="Copilot_20250801_143738.png" class="d-block w-100" alt="X-Burger " />
+      </div>
+      <div class="carousel-item">
+        <img src="Copilot_20250801_145152.png" class="d-block w-100" alt="Hot Dog " />
+      </div>
+      <div class="carousel-item">
+        <img src="Copilot_20250801_145513.png" class="d-block w-100" alt="Milkshake de Ovomaltine" />
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselNovidades" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselNovidades" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+
+  <!-- Cards dos Lanches e Bebidas -->
+  <h3 class="mb-4 text-danger">Nossos Lanches</h3>
+  <div class="row g-4">
+    <!-- Lanches -->
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <img src="Copilot_20250731_160402.png" class="card-img-top" alt="X-Burger" />
+        <div class="card-body">
+          <h5 class="card-title">X-Burger</h5>
+          <p class="card-text">Delicioso hambúrguer artesanal com queijo, alface e tomate.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <img src="Copilot_20250731_163842.png" class="card-img-top" alt="X-Bacon" />
+        <div class="card-body">
+          <h5 class="card-title">X-Bacon</h5>
+          <p class="card-text">Hambúrguer suculento com bacon crocante, queijo ,alface e maionese especial.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <img src="Copilot_20250731_162014.png" class="card-img-top" alt="Hot Dog" />
+        <div class="card-body">
+          <h5 class="card-title">Hot Dog</h5>
+          <p class="card-text">Cachorro-quente com salsicha especial, milho e/ou ervilha, molho caseiro ou mostarda. </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bebidas -->
+    <h3 class="mt-5 mb-4 text-danger">Bebidas</h3>
+
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <img src="Copilot_20250731_163500.png" class="card-img-top" alt="Milkshake" />
+        <div class="card-body">
+          <h5 class="card-title">Milkshake</h5>
+          <p class="card-text">Milkshake cremoso de Ovomaltine, sabor irresistível.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <img src="Copilot_20250731_164732.png" class="card-img-top" alt="Suco Natural" />
+        <div class="card-body">
+          <h5 class="card-title">Suco Natural</h5>
+          <p class="card-text">Suco natural feito com frutas frescas da estação.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-md-4">
+      <div class="card shadow-sm">
+        <img src="Copilot_20250731_165329.png" class="card-img-top" alt="Refrigerante" />
+        <div class="card-body">
+          <h5 class="card-title">Refrigerante</h5>
+          <p class="card-text">Refrigerante gelado para acompanhar seu lanche.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
